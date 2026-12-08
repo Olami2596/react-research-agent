@@ -1,0 +1,67 @@
+[
+    {
+        "source_id": "S001",
+        "title": "Model Context Protocol Documentation",
+        "url": "https://modelcontextprotocol.io/docs",
+        "domain": "modelcontextprotocol.io",
+        "category": "official",
+        "content": "MCP is an open protocol that standardizes how applications provide context to LLMs.",
+        "relevance_score": 0.98,
+        "publication_date": null,
+        "suitability": "medium",
+        "evidence_quality": "strong",
+        "reasoning": "The source precisely defines MCP, making it highly suitable for understanding the protocol itself. However, it does not address security risks of autonomous AI agents, limiting its overall suitability for the full research question."
+    },
+    {
+        "source_id": "S002",
+        "title": "AI Agent Security Research",
+        "url": "https://arxiv.org/abs/example",
+        "domain": "arxiv.org",
+        "category": "academic",
+        "content": "This research investigates security vulnerabilities in autonomous AI agent architectures.",
+        "relevance_score": 0.94,
+        "publication_date": null,
+        "suitability": "high",
+        "evidence_quality": "moderate",
+        "reasoning": "The content explicitly investigates security vulnerabilities in autonomous AI agent architectures, directly matching the research question. The brief excerpt does not reveal detailed methodology or peer‑review status, so the evidence quality is assessed as moderate."
+    },
+    {
+        "source_id": "S003",
+        "title": "OWASP AI Security",
+        "url": "https://owasp.org/",
+        "domain": "owasp.org",
+        "category": "industry",
+        "content": "Security guidance for applications incorporating artificial intelligence.",
+        "relevance_score": 0.91,
+        "publication_date": null,
+        "suitability": "medium",
+        "evidence_quality": "moderate",
+        "reasoning": "OWASP provides reputable security guidance for AI applications, which is relevant to the security aspect of the question. It does not focus specifically on autonomous agents or MCP, so its suitability is moderate. As an industry best‑practice source, its evidence quality is considered moderate."
+    },
+    {
+        "source_id": "S004",
+        "title": "Understanding AI Agents",
+        "url": "https://medium.com/example",
+        "domain": "medium.com",
+        "category": "blog",
+        "content": "An author's perspective on the development of autonomous AI agents.",
+        "relevance_score": 0.85,
+        "publication_date": null,
+        "suitability": "low",
+        "evidence_quality": "weak",
+        "reasoning": "The blog offers an author’s perspective on autonomous AI agents but lacks systematic analysis of security risks or MCP. As a non‑peer‑reviewed, opinion‑based source, its evidence quality is weak and its suitability for the research question is low."
+    },
+    {
+        "source_id": "S005",
+        "title": "AI Discussion",
+        "url": "https://reddit.com/r/artificial",
+        "domain": "reddit.com",
+        "category": "social_media",
+        "content": "A discussion about recent developments in artificial intelligence.",
+        "relevance_score": 0.72,
+        "publication_date": null,
+        "suitability": "low",
+        "evidence_quality": "insufficient",
+        "reasoning": "The Reddit discussion is user‑generated content with no authoritative analysis of MCP or security risks. The excerpt provides no concrete evidence, making the source unsuitable and its evidence quality insufficient."
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "claim_id": "C001",
+        "claim": "MCP is an open protocol that standardizes how applications provide context to LLMs.",
+        "support_status": "supported",
+        "supporting_evidence": [
+            {
+                "evidence_id": "E001",
+                "source_id": "S001",
+                "source_title": "Model Context Protocol Documentation",
+                "source_url": "https://modelcontextprotocol.io/docs",
+                "statement": "MCP is an open protocol that standardizes how applications provide context to LLMs.",
+                "relationship": "supports",
+                "reasoning": "The evidence statement exactly matches the claim, confirming that MCP is an open protocol that standardizes how applications provide context to LLMs."
+            }
+        ],
+        "partially_supporting_evidence": [],
+        "contradicting_evidence": [],
+        "reasoning": "Claim is fully supported by evidence E001."
+    },
+    {
+        "claim_id": "C002",
+        "claim": "The supplied security research investigates vulnerabilities in autonomous AI agent architectures.",
+        "support_status": "supported",
+        "supporting_evidence": [
+            {
+                "evidence_id": "E002",
+                "source_id": "S002",
+                "source_title": "AI Agent Security Research",
+                "source_url": "https://arxiv.org/abs/example",
+                "statement": "The research investigates security vulnerabilities in autonomous AI agent architectures.",
+                "relationship": "supports",
+                "reasoning": "The evidence explicitly states that the research investigates security vulnerabilities in autonomous AI agent architectures, matching the claim."
+            }
+        ],
+        "partially_supporting_evidence": [],
+        "contradicting_evidence": [],
+        "reasoning": "Claim is fully supported by evidence E002."
+    },
+    {
+        "claim_id": "C003",
+        "claim": "MCP guarantees secure connections with external tools.",
+        "support_status": "unsupported",
+        "supporting_evidence": [],
+        "partially_supporting_evidence": [],
+        "contradicting_evidence": [],
+        "reasoning": "No supplied evidence addresses whether MCP guarantees secure connections with external tools; therefore the claim lacks support."
+    },
+    {
+        "claim_id": "C004",
+        "claim": "OWASP provides security guidance for applications incorporating artificial intelligence.",
+        "support_status": "partially_supported",
+        "supporting_evidence": [],
+        "partially_supporting_evidence": [
+            {
+                "evidence_id": "E003",
+                "source_id": "S003",
+                "source_title": "OWASP AI Security",
+                "source_url": "https://owasp.org/",
+                "statement": "OWASP provides security guidance for applications incorporating artificial intelligence.",
+                "relationship": "partially_supports",
+                "reasoning": "The evidence indicates OWASP provides security guidance for AI applications, but its verification status is partially_supported, meaning it does not fully establish the claim."
+            }
+        ],
+        "contradicting_evidence": [],
+        "reasoning": "Claim is only partially supported by evidence E003; additional verification would be needed for full support."
+    }
+]

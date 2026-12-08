@@ -1,0 +1,35 @@
+[
+    {
+        "evidence_id": "E001",
+        "source_id": "S001",
+        "source_title": "Model Context Protocol Documentation",
+        "statement": "MCP is an open protocol that standardizes how applications provide context to LLMs.",
+        "evidence_type": "explicit",
+        "supporting_text": "MCP is an open protocol that standardizes how applications provide context to LLMs.",
+        "source_url": "https://modelcontextprotocol.io/docs",
+        "verification_status": "supported",
+        "verification_reason": "The supporting text is identical to the statement, directly establishing it without any added claims."
+    },
+    {
+        "evidence_id": "E002",
+        "source_id": "S002",
+        "source_title": "AI Agent Security Research",
+        "statement": "The research investigates security vulnerabilities in autonomous AI agent architectures.",
+        "evidence_type": "explicit",
+        "supporting_text": "This research investigates security vulnerabilities in autonomous AI agent architectures.",
+        "source_url": "https://arxiv.org/abs/example",
+        "verification_status": "supported",
+        "verification_reason": "The supporting text conveys the same meaning as the statement, confirming that the research investigates security vulnerabilities in autonomous AI agent architectures."
+    },
+    {
+        "evidence_id": "E003",
+        "source_id": "S003",
+        "source_title": "OWASP AI Security",
+        "statement": "OWASP provides security guidance for applications incorporating artificial intelligence.",
+        "evidence_type": "explicit",
+        "supporting_text": "Security guidance for applications incorporating artificial intelligence.",
+        "source_url": "https://owasp.org/",
+        "verification_status": "partially_supported",
+        "verification_reason": "The supporting text confirms the existence of security guidance for AI applications, but it does not attribute that guidance to OWASP, which the statement adds."
+    }
+]
